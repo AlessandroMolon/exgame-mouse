@@ -7,7 +7,13 @@
     "moduleResolution": "node",
     "allowImportingTsExtensions": false,
     "noEmit": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+     "types": ["node"],
+      "baseUrl": "src",
+    "paths": {
+      "@api/*": ["api/*"]
+    },
+     "include": ["src"]
   },
   "include": ["./**/*.ts"],
   "exclude": ["node_modules"]
